@@ -35,5 +35,7 @@ the configured data directory. Secrets are never read by the browser bundle.
 
 ## License
 
-Code is AGPL-3.0-or-later. Imported media remains under its own license and is
-never redistributed by the project without an explicit license record.
+Open Motion Studio is free software under the [GNU AGPL-3.0-or-later](LICENSE).
+
+Imported media remains under its own license and is never redistributed by the
+project without an explicit license record.
